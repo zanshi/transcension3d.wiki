@@ -1,10 +1,15 @@
 Welcome to the swag3d wiki!
 
 
-##  General Patterns
+##  [Patterns](//github.com/zanshi/swag3d/wiki/Patterns)
+
+* [Game Loop](#game-loop)
+* [Component](#component)
+* [Update](#update)
+* [Factory](#factory)
 
 
-### Game Loop
+### Game Loop ###
 
 * [Game Programming Patterns](http://gameprogrammingpatterns.com/game-loop.html)
 * [Gafferon Games](http://gafferongames.com/game-physics/fix-your-timestep/)
@@ -85,8 +90,7 @@ while (!gameOver) {
 }
 ```
 
-
-### Components
+### Component ###
 
 * [Game Programming Patterns](http://gameprogrammingpatterns.com/component.html)
 
@@ -119,7 +123,13 @@ private:
 
 ```
 
-### Factory Pattern
+
+### Update ###
+
+
+
+
+### Factory ###
 
 ```c++
 GameObject *createBjorn() {
