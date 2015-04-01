@@ -13,4 +13,4 @@ Welcome to the swag3d wiki!
 
 ## Physics
 
-* [Gafferon Games](http://gafferongames.com/game-physics/physics-in-3d/)
+* [Gafferon Games](http://gafferongames.com/game-physics/) Crazy good articles on physics in gaming in general, as well as in 3D
