@@ -18,3 +18,4 @@ Welcome to the swag3d wiki!
 ## Rendering/Shading
 
 * [Deferred Shading] (http://ogldev.atspace.co.uk/www/tutorial35/tutorial35.html)
+* [Ambient occlusion (SSAO)] (http://john-chapman-graphics.blogspot.se/2013/01/ssao-tutorial.html)
