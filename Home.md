@@ -3,7 +3,7 @@ Welcome to the swag3d wiki!
 
 ## General Engine stuff
 
-[Artemis Game Engine Framework](https://github.com/gemserk/artemis/)
+* [Artemis Game Engine Framework](https://github.com/gemserk/artemis/)
 
 ##  [Patterns](//github.com/zanshi/swag3d/wiki/Patterns)
 
