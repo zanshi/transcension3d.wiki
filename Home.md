@@ -3,7 +3,8 @@ Welcome to the swag3d wiki!
 
 ## General Engine stuff
 
-* [Artemis Game Engine Framework](https://github.com/gemserk/artemis/)
+* [EntityX](https://github.com/alecthomas/entityx)
+Entity-Component-System (ECS) library
 
 ##  [Patterns](//github.com/zanshi/swag3d/wiki/Patterns)
 
