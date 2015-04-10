@@ -1,1 +1,1 @@
-(http://en.wikipedia.org/wiki/Entity_component_system) Wikipedia documentation
+[http://en.wikipedia.org/wiki/Entity_component_system](Wikipedia documentation)
