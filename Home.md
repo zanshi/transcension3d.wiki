@@ -24,7 +24,5 @@ Entity-Component-System (ECS) library
 
 * [Deferred Shading] (http://ogldev.atspace.co.uk/www/tutorial35/tutorial35.html)
 * [Ambient occlusion (SSAO)] (http://john-chapman-graphics.blogspot.se/2013/01/ssao-tutorial.html)
-
 * [GPU Gems 1-3](https://developer.nvidia.com/gpugems/GPUGems/gpugems_pref01.html)
-
 * [BSP Tree](http://web.cs.wpi.edu/~matt/courses/cs563/talks/bsp/bsp.html)
