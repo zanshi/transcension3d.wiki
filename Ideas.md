@@ -3,8 +3,8 @@ JSON structure for Entity definitions:
 ```json
 {
     "Wall": [
-        "StaticComponent",
-        "TransformComponent"
+        "TransformComponent",
+        "MeshComponent"
     ]
 }
 ```
