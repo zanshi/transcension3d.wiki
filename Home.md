@@ -28,6 +28,15 @@ Entity-Component-System (ECS) library
 * [GPU Gems 1-3](https://developer.nvidia.com/gpugems/GPUGems/gpugems_pref01.html)
 * [BSP Tree](http://web.cs.wpi.edu/~matt/courses/cs563/talks/bsp/bsp.html)
 
+## Mat4x4 in Assimp/GLM/GLSL
+
+Mat4 is 'row-major' in Assimp, which means that you access an element like so:
+```c++
+float element = my_matrix[row][element];
+```
+
+Mat4 is 'column-major' in GLM and GLSL, which means that you access an element 
+
 
 
 ## Windows build stuff
