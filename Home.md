@@ -32,11 +32,13 @@ Entity-Component-System (ECS) library
 
 Mat4 is 'row-major' in Assimp, which means that you access an element like so:
 ```c++
-float element = my_matrix[row][element];
+float element = my_matrix[row][column];
 ```
 
-Mat4 is 'column-major' in GLM and GLSL, which means that you access an element 
-
+Mat4 is 'column-major' in GLM and GLSL, which means that you access an element like so:
+```c++
+float element = my_matrix[column][row];
+```
 
 
 ## Windows build stuff
