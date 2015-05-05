@@ -16,6 +16,8 @@ Entity-Component-System (ECS) library
 
 ***
 
+## [Engine structure](//github.com/zanshi/swag3d/wiki/Engine-structure)
+
 ## Physics
 
 * [Gafferon Games](http://gafferongames.com/game-physics/) Crazy good articles on physics in gaming in general, as well as in 3D
