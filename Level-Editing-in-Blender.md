@@ -51,5 +51,5 @@ Materials in the engine have four components: **diffuse**, **specular**, **ambie
 
 To set the specularity in blender go to the object's material tab and scroll down to the Specularity section.
 
-![](http://bit.ly/1JHrPm4)
+![](https://dl-web.dropbox.com/get/Screenshots/Sk%C3%A4rmklipp%202015-05-13%2016.30.00.png?_subject_uid=33665120&w=AACoJ-FlQwNQ6apmn2iOvRfKwTPAjJOO5LM8D0-fWl-EQw)
 
