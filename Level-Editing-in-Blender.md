@@ -45,11 +45,17 @@ The Player is represented by a single camera in the scene, named 'Camera'. Its p
 
 ### Materials
 
+![](http://upload.wikimedia.org/wikipedia/commons/3/33/Blender-2.5_materials.png)
+
 Materials in the engine have four components: **diffuse**, **specular**, **ambient** (all vec3's) and **shininess** (float).
 
 #### Specularity
 
 To set the specularity in blender go to the object's material tab and scroll down to the Specularity section.
 
-![](https://dl-web.dropbox.com/get/Screenshots/Sk%C3%A4rmklipp%202015-05-13%2016.30.00.png?_subject_uid=33665120&w=AACoJ-FlQwNQ6apmn2iOvRfKwTPAjJOO5LM8D0-fWl-EQw)
+The intensity parameter does nothing in the engine (I think).
+
+The hardness parameter is translated to the shininess variable in-engine. It controls the size of the spec.
+
+The color parameter is translated to the specular variable. Adjust its color and brightness level (of rgb) to control the spec level as well.
 
