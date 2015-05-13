@@ -40,3 +40,16 @@ Spot lights will be implemented if needed.
 ### The Player
 
 The Player is represented by a single camera in the scene, named 'Camera'. Its position and rotation is important, its perspective attributes in Blender are discarded and reset from the engine itself.
+
+***
+
+### Materials
+
+Materials in the engine have four components: **diffuse**, **specular**, **ambient** (all vec3's) and **shininess** (float).
+
+#### Specularity
+
+To set the specularity in blender go to the object's material tab and scroll down to the Specularity section.
+
+![](https://www.dropbox.com/s/oypv9woqysugf1o/Sk%C3%A4rmklipp%202015-05-13%2016.30.00.png?dl=0)
+
